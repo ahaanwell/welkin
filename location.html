@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the Location for Adarsh Welkin Park. Discover the cost of our various residential options, including , 2,3 and 4 BHK apartments and luxury apartments, designed to offer premium living at competitive prices." />
+    <meta name="keywords" content="Adarsh Welkin Park, Adarsh Welkin Park Location" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="Assist/favicon.ico" rel="icon">
+    <style>
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+    <title>Location | Adarsh Welkin Park - Affordable Luxury Living</title>
+</head>
+
+<body>
+
+    <div id="formModel"></div>
+    <div class="sticky top-0 bg-white max:h-[10px] z-20 hidden md:hidden lg:block">
+        <nav class="flex lg:w-[98%] xl:w-[90%] m-auto justify-between items-center">
+            <div class="p-1">
+                <a href="/" class="flex flex-col flex-center">
+                    <img class=" w-[135px]" src="./Assist/logo.webp" alt="logo">
+                </a>
+            </div>
+            <ul class="flex ">
+                <li class="border-r-2 py-2 xl:px-5 px-3 text-md font-medium hover:bg-[#1e4191] hover:text-white"><a
+                        href="/">Home</a>
+                </li>
+                <li class="border-r-2 py-2 xl:px-5 px-3 text-md font-medium hover:bg-[#1e4191] hover:text-white"><a
+                        href="/price.html">Price</a>
+                </li>
+                <li class="border-r-2 py-2 xl:px-5 px-3 text-md font-medium hover:bg-[#1e4191] hover:text-white"><a
+                        href="/sitefloorplan.html">Site &
+                        Floor
+                        Plan</a>
+                </li>
+                <li class="border-r-2 py-2 xl:px-5 px-3 text-md font-medium bg-primary text-white"><a
+                    href="/location.html">Location</a></li>
+                <li class="border-r-2 py-2 xl:px-5 px-3 text-md font-medium hover:bg-[#1e4191] hover:text-white"><a
+                        href="/#amenities">Amenities</a></li>
+                <li class="border-r-2 py-2 xl:px-5 px-3 text-md font-medium hover:bg-[#1e4191] hover:text-white"><a
+                        href="/#gallery">Gallery</a></li>
+                <li class="border-r-2 py-2 xl:px-5 px-3 text-md font-medium hover:bg-[#1e4191] hover:text-white cursor-pointer"
+                    onclick="openModel()">Brochure</li>
+                <li class="border-r-2 py-2 xl:px-1 px-3 text-md font-medium text-[#9b6d07]"><a
+                    class="bg-primary text-white px-2 py-1 rounded-full"
+                    href="https://wa.me/+919380660766?text=Hi!%20I%27m%20Interested%20In%20Adarsh%20Welkin%20Park%20Please%20Share%20Details." target="_blank">
+                    <i class="fa fa-whatsapp"></i> +919380660766</a></li>
+            </ul>
+        </nav>
+    </div>
+    <!-- <div> -->
+    <div class="sticky top-0 bg-white z-20 lg:hidden">
+        <div class="flex justify-between items-center py-2 px-3">
+            <div class="">
+                <a href="/" class="flex flex-col flex-center">
+                    <img class=" w-[120px]" src="./Assist/logo.webp" alt="logo">
+                </a>
+            </div>
+            <div>
+                <button class="mennBarBtn border-1 px-2 text-xl" id="mennBarBtn" onclick="handleMenuBar()"><i
+                        class="fa fa-bars"></i></button>
+            </div>
+        </div>
+    </div>
+    <nav>
+        <div class=" h-[100vh] fixed right-[-694px] md:right-[-990px] bg-white w-[90%] z-50 mt-1 lg:hidden mobileNavlinkContainer"
+            id="mobileNavlinkContainer">
+            <ul class="flex flex-col">
+                <li class="border-r-2 py-1 px-5 text-lg font-medium" onclick="handleMenuBar()"><a href="/">Home</a></li>
+                <li class="border-r-2 py-1 px-5 text-lg font-medium" onclick="handleMenuBar()"><a
+                        href="/price.html">Price</a></li>
+                <li class="border-r-2 py-1 px-5 text-lg font-medium" onclick="handleMenuBar()"><a
+                        href="/sitefloorplan.html">Site & Floor Plan</a>
+                </li>
+                <li class="border-r-2 py-1 px-5 text-lg font-medium" onclick="handleMenuBar()"><a
+                    href="/location.html">Location</a></li>
+                <li class="border-r-2 py-1 px-5 text-lg font-medium" onclick="handleMenuBar()"><a
+                        href="/#amenities">Amenities</a></li>
+                <li class="border-r-2 py-1 px-5 text-lg font-medium" onclick="handleMenuBar()"><a
+                        href="/#gallery">Gallery</a></li>
+                
+                <li class="border-r-2 py-1 px-5 text-lg font-medium cursor-pointer" onclick="openModel()">Brochure</li>
+                <li class="border-r-2 py-1 px-5 text-lg font-medium">
+                    <a href="https://wa.me/+919380660766?text=Hi!%20I%27m%20Interested%20In%20Adarsh%20Welkin%20Park%20Please%20Share%20Details."
+                        target="_blank"><i class="fa fa-whatsapp"></i> +91 9380660766</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- </div> -->
+    <div class="fixed z-20 top-20 left-[-215px] broucherDownloadContainer" id="broucherDownloadContainer">
+        <div class="relative justify-center items-center w-[215px]">
+            <form action="" class=" flex flex-col p-4 rounded-md gap-4 bg-primary">
+                <h4 class="text-white text-center text-xl font-semibold">Download Broucher</h4>
+                <input class="px-2 py-1 border-b border-black outline-none rounded-md" type="text" placeholder="Name"
+                    name="name" id="name_3">
+                <input class="px-2 py-1 border-b border-black outline-none rounded-md" type="text"
+                    placeholder="Mobile No" name="number" id="number_3">
+                <input class="px-2 py-1 border-b border-black outline-none rounded-md" type="email"
+                    placeholder="E-Mail Address" name="email" id="email_3">
+                <button id="submitBtn_3" onclick="submitBtn3(event)"
+                    class="text-[#1e4191] font-semibold bg-white px-6 py-1 rounded-sm w-full m-auto">
+                    Download
+                </button>
+            </form>
+            <div class="rotate-90 absolute right-[-66px] md:right-[-64px] top-7 ">
+                <button style="line-height: 1rem;" onclick="toggleBrochureDownloadForm()"
+                    class="bg-[#1e4191] text-md w-[93px] px-1 py-1 text-white rounded-sm animate-color-change">
+                    Download Broucher <i id="brochureArrow" class='fa fa-arrow-circle-up'></i>
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="fixed z-20 bottom-16 left-[-215px] costSheetDownloadContainer" id="costSheetDownloadContainer">
+        <div class="relative justify-center items-center w-[215px]">
+            <form action="" class=" flex flex-col p-4 rounded-md gap-4 bg-primary">
+                <h4 class="text-white text-center text-lg font-semibold">Download Cost Sheet</h4>
+                <input class="px-2 py-1 border-b border-black outline-none rounded-md" type="text" placeholder="Name"
+                    name="name" id="name_4">
+                <input class="px-2 py-1 border-b border-black outline-none rounded-md" type="text"
+                    placeholder="Mobile No" name="number" id="number_4">
+                <input class="px-2 py-1 border-b border-black outline-none rounded-md" type="email"
+                    placeholder="E-Mail Address" name="email" id="email_4">
+                <button id="submitBtn_4" onclick="submitBtn4(event)"
+                    class="text-[#fd2845] bg-white px-6 py-1 rounded-sm w-full m-auto">
+                    Download
+                </button>
+            </form>
+            <div class="rotate-90 absolute right-[-70px] md:right-[-10px] top-7 md:bottom-16">
+                <button style="line-height: 1rem;" onclick="toggleCostSheetDownloadForm()"
+                    class="bg-[#1e4191] px-1 py-1 text-md w-[100px] md:w-[100px] text-white rounded-sm animate-color-change">
+                    Download Costsheet <i id="costSheetArrow" class='fa fa-arrow-circle-up'></i>
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="fixed z-20 top-1/2 right-[-37px] broucherDownloadContainer2" id="broucherDownloadContainer2">
+        <button onclick="openModel()" class="bg-[#1e4191] px-2 py-1 text-white rotate-[270deg] rounded-sm">
+            Enquiry Now
+        </button>
+    </div>
+    <!-- ================================ -->
+    <section class="priceContainer lg:h-[50vh] h-[30vh] flex justify-center items-center">
+        <h2 class="text-3xl font-bold text-white w-full text-center p-4">Location</h2>
+    </section>
+    <section>
+        <div class="lg:w-[75%] w-[90%] m-auto py-4">
+            <h1 class="lg:text-3xl text-2xl text-center font-semibold mt-4 text-slate-700">Adarsh Welkin Park Location</h1>
+            <!-- ======================= -->
+        </div>
+    </section>
+
+
+    <div id="footer-placeholder"></div>
+    <script>
+        fetch('../footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            });
+        fetch('../formmodel.html')
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById('formModel').innerHTML = html;
+                const script = document.createElement('script');
+                script.src = 'price.js';
+                document.body.appendChild(script);
+            });
+
+    </script>
+</body>
+
+</html>

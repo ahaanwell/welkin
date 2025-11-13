@@ -1,0 +1,65 @@
+<div class=" fixed w-full h-full bg-[#0000008f] hidden z-50" id="modelContainer">
+        <div class="flex justify-center items-center h-[100vh] mt-[1%]">
+            <div class="lg:w-[500px] w-[95%] relative bg-white">
+                <button id="modelRemoveBtn" class="absolute right-1 text-lg text-white"><i
+                        class="fa fa-remove"></i></button>
+                <div class="bg-primary p-2">
+                    <h4 class="text-center lg:text-2xl text-xl font-semibold text-white text-shadow" id="formHeading">
+                        Enquire Now For
+                        More Details
+                    </h4>
+                </div>
+                <div class="flex">
+                    <div class="w-[25%] flex flex-col gap-6 bg-[#f9f9f9] p-4 lg:block hidden">
+                        <div class="flex flex-col justify-center items-center gap-2">
+                            <img class="w-[60px]" src="Assist/telephone-call.webp" alt="telephone-call">
+                            <span class="text-xs">Instant Call Back</span>
+                        </div>
+                        <div class="flex flex-col justify-center items-center gap-2">
+                            <img class="w-[60px]" src="/Assist/house.webp" alt="">
+                            <span class="text-xs">Free visit</span>
+                        </div>
+                        <div class="flex flex-col justify-center items-center gap-2">
+                            <img class="w-[60px]" src="/Assist/rupees.webp" alt="">
+                            <span class="text-xs">Unmatched Price</span>
+                        </div>
+                    </div>
+                    <form action="" class="lg:w-[75%] w-[100%] flex flex-col p-5 gap-4">
+                        <input required name="name" class="p-2 border-b border-black outline-none" type="text"
+                            placeholder="Name" id="name_1">
+                        <div class="flex w-full">
+                            <select name="country_code" class="outline-none border-b border-black" id="country_code_1">
+                                <option value="+91">+91(IND)</option>
+                                <option value="+971">+971(UAE)</option>
+                                <option value="+44">+44(UK)</option>
+                                <option value="+1">+1(USA)</option>
+                            </select>
+                            <input required name="number" class="p-2 border-b border-black outline-none" type="text"
+                                placeholder="Mobile No" id="number_1">
+                        </div>
+                        <input required name="email" class="p-2 border-b border-black outline-none" type="email"
+                            placeholder="E-Mail Address" id="email_1">
+                        <button
+                            class="bg-primary shadow-[0_4px_10px_rgba(0,0,0,0.25)] rounded-md px-6 py-1 text-white rounded-sm w-fit m-auto"
+                            id="submitBtn_1" onclick="submitBtn1(event)">
+                            Submit Now
+                        </button>
+                        <div class="flex justify-between items-center">
+                            <div
+                                class="bg-primary py-1 lg:px-3 px-1 rounded-md shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                                <i class="fa fa-whatsapp text-white"></i>
+                                <a class="text-white"
+                                    href="https://wa.me/+919380660766?text=Hi!%20I%27m%20Interested%20In%20Adarsh%20Welkin%20Park%20Please%20Share%20Details."
+                                    target="_blank">
+                                    WhatsApp</a>
+                            </div>
+                            <div class="bg-primary py-1 lg:px-3 px-1 rounded-md shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                                <i class='fa fa-phone-square text-white'></i>
+                                <a class="text-white" href="tel:+919380660766">Call Now</a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
